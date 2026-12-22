@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090914">
+<title>Chippu.exe — Birthday Edition</title>
+<style>
+:root{--bg:#090914;--panel:#111222;--line:#292944;--pink:#ff77b7;--violet:#a78bfa;--mint:#7cf5cf;--text:#f6f2ff;--muted:#aaa5c2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 15% 10%,#272044 0,transparent 32%),radial-gradient(circle at 85% 25%,#3a1737 0,transparent 28%),var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:37px 37px;z-index:-1}
+.wrap{width:min(1050px,92%);margin:auto}.top{display:flex;justify-content:space-between;align-items:center;padding:22px 0;color:var(--muted);font:13px ui-monospace,monospace}.logo{color:var(--mint)}.pill{border:1px solid var(--line);padding:6px 11px;border-radius:30px}
+.hero{min-height:82vh;display:grid;align-content:center;padding:55px 0}.terminal{background:#0d0e1a;border:1px solid #383653;border-radius:18px;box-shadow:0 20px 80px #0008;overflow:hidden;max-width:760px;margin:auto;width:100%}.termbar{display:flex;gap:7px;padding:13px 16px;border-bottom:1px solid #292944;background:#151527}.dot{height:10px;width:10px;border-radius:50%;background:#ff6b81}.dot:nth-child(2){background:#ffd166}.dot:nth-child(3){background:#69e6ae}.termcontent{padding:25px;font:14px/1.9 ui-monospace,SFMono-Regular,monospace}.prompt{color:var(--mint)}.pink{color:var(--pink)}.violet{color:var(--violet)}.cursor{display:inline-block;width:8px;height:17px;background:var(--mint);vertical-align:middle;animation:blink 1s steps(2) infinite}@keyframes blink{50%{opacity:0}}
+h1{font-size:clamp(42px,8vw,78px);line-height:1.02;margin:18px 0 12px;letter-spacing:-3px}.gradient{background:linear-gradient(90deg,#fff,#ff8bc6,#b6a0ff);-webkit-background-clip:text;background-clip:text;color:transparent}.sub{color:var(--muted);font-size:18px}.btn{border:0;border-radius:12px;padding:13px 20px;background:linear-gradient(100deg,var(--pink),var(--violet));color:#160d24;font-weight:800;cursor:pointer;box-shadow:0 8px 30px #c45ca944;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn.secondary{background:#1b1b30;color:var(--text);border:1px solid var(--line);box-shadow:none}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+section{padding:65px 0}.eyebrow{font:12px ui-monospace,monospace;color:var(--mint);letter-spacing:2px;text-transform:uppercase}h2{font-size:clamp(28px,5vw,44px);line-height:1.15;margin:10px 0 15px}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.card{background:#111222d9;border:1px solid var(--line);border-radius:18px;padding:22px}.card h3{margin:0 0 8px}.photo{height:260px;border-radius:14px;border:1px dashed #62567e;background:linear-gradient(135deg,#251b37,#17182b);display:grid;place-items:center;overflow:hidden;color:#d9c9ef;text-align:center}.photo img{width:100%;height:100%;object-fit:cover}.photo small{display:block;color:var(--muted);font:12px ui-monospace,monospace;padding:15px}.reasons{display:grid;grid-template-columns:repeat(5,1fr);gap:9px;margin-top:22px}.reason{min-height:75px;background:#17172a;border:1px solid var(--line);border-radius:12px;color:var(--pink);font:700 18px ui-monospace,monospace;cursor:pointer}.reason:hover{border-color:var(--pink);transform:translateY(-2px)}.reveal{min-height:70px;margin-top:14px;padding:18px;border-radius:12px;background:#17172a;color:#f5d9eb;border:1px solid #49304d}.challenge input{width:min(100%,360px);background:#090914;border:1px solid #494365;color:white;border-radius:10px;padding:13px;font:15px ui-monospace,monospace}.letter{white-space:pre-line;color:#eee4f7}.footer{text-align:center;padding:55px 0 70px;color:var(--muted);font:13px ui-monospace,monospace}.heart{color:var(--pink);animation:pulse 1.3s infinite}@keyframes pulse{50%{transform:scale(1.2)}}.hidden{display:none}.cake{font-size:54px;cursor:pointer;user-select:none}.confetti{position:fixed;top:-20px;font-size:22px;animation:fall 3s linear forwards;pointer-events:none;z-index:9}@keyframes fall{to{transform:translateY(110vh) rotate(600deg);opacity:0}}
+@media(max-width:650px){.grid{grid-template-columns:1fr}.reasons{grid-template-columns:repeat(5,1fr)}.termcontent{padding:17px;font-size:12px}.photo{height:230px}.hero{min-height:75vh}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><div class="logo">♥ anshad.dev <span style="color:#777">/ special-project</span></div><div class="pill">BUILD: <span style="color:var(--mint)">SUCCESS</span></div></header>
+<main>
+<section class="hero">
+<div class="terminal">
+<div class="termbar"><i class="dot"></i><i class="dot"></i><i class="dot"></i><span style="margin-left:8px;color:#aaa5c2;font:12px ui-monospace">birthday-surprise — terminal</span></div>
+<div class="termcontent">
+<div><span class="prompt">anshad@heart:~$</span> npm run birthday -- --for="Chippu"</div>
+<div class="muted">> compiling 25 years of awesomeness...</div>
+<div class="muted">> loading smiles, memories &amp; unlimited love...</div>
+<div class="pink">> warning: excessive cuteness detected.</div>
+<div class="violet">> deploying one very important message...</div>
+<div style="margin-top:22px;color:#aaa5c2">SYSTEM MESSAGE:</div>
+<h1><span class="gradient">Happy 25th,</span><br>Chippu! <span class="heart">♥</span></h1>
+<p class="sub">A tiny website. A huge amount of love.<br>Built with questionable coding hours and very serious feelings.</p>
+<div class="actions"><button class="btn" onclick="document.querySelector('#surprise').scrollIntoView({behavior:'smooth'})">Run the surprise() function →</button><button class="btn secondary" onclick="party()">sudo make-it-sparkle ✨</button></div>
+<div style="margin-top:20px;color:#777">anshad@heart:~$ <span class="cursor"></span></div>
+</div></div>
+</section>
+<section id="surprise">
+<div class="eyebrow">// 01 — the main feature</div><h2>Today, the world got its <span class="pink">best update.</span></h2>
+<p class="muted">Version 25.0 is officially released. Known features include an even brighter smile, upgraded brilliance, and a heart that deserves all the good things.</p>
+<div class="grid" style="margin-top:25px">
+<div class="card"><div class="eyebrow">release notes</div><h3>Chippu v25.0</h3><p>✓ 25 years of being wonderfully you<br>✓ Infinite kindness (apparently no storage limit)<br>✓ Stronger, smarter, more unstoppable<br>✓ Still the favourite notification on my phone</p></div>
+<div class="card"><div class="eyebrow">system diagnostics</div><h3>Relationship status</h3><p>Crush.exe: <span class="mint">running</span><br>Love: <span class="mint">∞</span><br>Favourite person: <span class="pink">Chippu</span><br>Uninstall option: <span class="pink">not found</span></p></div>
+</div>
+</section>
+<section>
+<div class="eyebrow">// 02 — our little gallery</div><h2>Favourite memories.log</h2><p class="muted">Add your photos to the assets folder using the filenames shown below. They'll appear here automatically.</p>
+<div class="grid">
+<div class="card"><div class="photo"><img src="assets/photo1.webp" alt="Our mirror selfie" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><small style="display:none">Our mirror selfie<br><b>assets/photo1.webp</b></small></div><p class="muted">our_mirror_moment.webp</p></div>
+<div class="card"><div class="photo"><img src="assets/photo2.webp" alt="Chippu in her saree" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><small style="display:none">Chippu in her beautiful saree<br><b>assets/photo2.webp</b></small></div><p class="muted">chippu_beautiful.webp</p></div>
+</div>
+</section>
+<section>
+<div class="eyebrow">// 03 — click to reveal</div><h2>25 little reasons ❤️</h2><p class="muted">Tap a number to reveal a reason. These are starter lines—make them personal before publishing.</p>
+<div class="reasons" id="reasons"></div><div class="reveal" id="reasonText">Choose a number, birthday girl… 👀</div>
+</section>
+<section class="challenge">
+<div class="eyebrow">// 04 — tiny developer challenge</div><h2>Unlock the secret message</h2><p class="muted">A very advanced security check. Obviously.</p>
+<div class="card"><p>What does this JavaScript return?</p><pre style="color:var(--mint);font:15px ui-monospace">const myFavouritePerson = "Fathima";<br>console.log(myFavouritePerson);</pre>
+<input id="answer" placeholder="Type your answer..." autocomplete="off"><button class="btn" style="margin-left:8px" onclick="unlock()">Execute</button><p id="challengeResult" class="muted"></p><div id="secret" class="hidden"><h3 class="pink">ACCESS GRANTED 💗</h3><p>Congratulations! You unlocked the biggest feature in my life: YOU. No bug, no update, no version upgrade could ever replace you. Happy birthday, my favourite human. — Ikku</p></div></div>
+</section>
+<section>
+<div class="eyebrow">// 05 — one last thing</div><h2>ഇക്കുവിന്റെ ചിപ്പുവിനുള്ള കത്ത്</h2>
+<div class="card"><p class="letter">എന്റെ ചിപ്പു മോളേ,
+
+നിനക്ക് 25 വയസ്സായീട്ടോ! ❤️ എന്റെ മോൾടെ കൂടെ ഇരുന്ന് നിന്റെ ഈ സ്പെഷ്യൽ ഡേ ആഘോഷിക്കണമെന്നായിരുന്നു എന്റെ ഏറ്റവും വലിയ ആഗ്രഹം. ഇപ്പോൾ ദൂരെയാണെങ്കിലും എന്റെ മനസ്സ് മുഴുവൻ ഇന്ന് നിന്റെ അടുത്താണ്.
+
+അടുത്ത വർഷം എന്തായാലും നമ്മൾ ഒരുമിച്ച് കേക്ക് മുറിക്കും, ഒരുപാട് ചിരിക്കും, ഈ ദിവസത്തെ മനോഹരമായൊരു ഓർമ്മയാക്കും. എന്റെ ചിപ്പു വാവയ്ക്ക് 25 ആയെന്ന് ആരും വിശ്വസിക്കില്ലല്ലോ! ആരെങ്കിലും പ്രായം ചോദിച്ചാൽ 18 എന്ന് പറഞ്ഞാൽ മതി… ബാക്കി ഞാൻ നോക്കിക്കോളാം! 😘
+
+ഇനിയും ഒരുപാട് വർഷം ആരോഗ്യത്തോടെയും സന്തോഷത്തോടെയും ആഫിയത്തോടെയും ജീവിക്കാൻ അല്ലാഹു നിന്നെ അനുഗ്രഹിക്കട്ടെ. നിന്റെ എല്ലാ നല്ല ആഗ്രഹങ്ങളും സ്വപ്നങ്ങളും സഫലമാകട്ടെ. നമുക്ക് ഒരുമിച്ച് ഒരുപാട് കാലം സ്നേഹത്തോടെയും സമാധാനത്തോടെയും സന്തോഷത്തോടെയും ജീവിക്കണം, എന്റെ ചിപ്പൂ…
+
+എന്റെ ചിപ്പു ടുട്ടൂസിന് ഒരായിരം ഉമ്മകളോടെ ഹാപ്പി ബർത്ത്ഡേ! ❤️
+
+എന്നും നിന്റെ സ്വന്തം,
+ഇക്കു ❤️</p></div>
+</section>
+<section style="text-align:center">
+<div class="eyebrow">// bonus — birthday protocol</div><h2>Make a wish, birthday girl!</h2><div class="cake" onclick="party()" title="Tap the cake">🎂</div><p class="muted">Tap the cake to launch the birthday protocol.</p>
+<div class="card" style="max-width:560px;margin:18px auto 0;text-align:left">
+<div class="eyebrow">birthday soundtrack</div><h3 style="margin:8px 0">Mailanchi Chelu — your selected version</h3>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px">
+<iframe src="https://www.youtube-nocookie.com/embed/y6MISTIybHk?rel=0" title="Mailanchi Chelu Mappila song" style="position:absolute;inset:0;width:100%;height:100%;border:0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+<p class="muted" style="font-size:12px">Press Play to start. Internet access is required.</p></div>
+</section>
+</main>
+<footer class="footer">crafted with <span class="heart">♥</span> by Ikku · no frameworks, just feelings.<br>© Fathima's 25th birthday edition</footer>
+</div>
+<script>
+const reasons=[
+"Your smile can fix my worst days.","You make ordinary moments feel special.","Your ambition inspires me.","You are wonderfully you.","Your laugh is my favourite sound.",
+"You make me want to be better.","You have a beautiful way of caring.","You turn little things into memories.","You are my favourite notification.","You make life more colourful.",
+"Your strength is beautiful.","You never stop growing.","You make me laugh.","You have a brilliant mind.","You make my world softer.",
+"You are worth celebrating every day.","You make even silence comfortable.","You are my favourite teammate.","Your dreams deserve the whole sky.","You bring out my silly side.",
+"You are thoughtful in ways you don't notice.","You make the future exciting.","You are one of a kind.","You are loved more than this page can show.","Because you're Fathima. That's enough."
+];
+const grid=document.getElementById('reasons');
+reasons.forEach((r,i)=>{let b=document.createElement('button');b.className='reason';b.textContent=String(i+1).padStart(2,'0');b.setAttribute('aria-label','Reveal reason '+(i+1));b.onclick=()=>document.getElementById('reasonText').textContent=r;grid.appendChild(b)});
+function unlock(){let a=document.getElementById('answer').value.trim().toLowerCase();let p=document.getElementById('challengeResult');if(a==='fathima'){document.getElementById('secret').classList.remove('hidden');p.textContent='Correct! Deploying secret message…';party()}else p.textContent='Hmm… try running the code again 😉'}
+function party(){const symbols=['💖','✨','🎉','💕','⭐','🌸'];for(let i=0;i<45;i++){let e=document.createElement('span');e.className='confetti';e.textContent=symbols[Math.floor(Math.random()*symbols.length)];e.style.left=Math.random()*100+'vw';e.style.animationDelay=Math.random()*1.2+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),4500)}}
+
+</script>
+</body></html>
